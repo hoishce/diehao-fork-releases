@@ -1,0 +1,15 @@
+{
+  "version": "0.9.17",
+  "edition": "community",
+  "notes": "叠号 fork v0.9.17（社区版，含图标修复与自动更新）",
+  "pub_date": "2026-12-28T10:36:16Z",
+  "release_page_url": "https://github.com/hoishce/diehao-fork-releases/releases/tag/v0.9.17",
+  "platforms": {
+    "windows": {
+      "url": "https://github.com/hoishce/diehao-fork-releases/releases/download/v0.9.17/diehao-fork-community-windows-x64-setup.exe",
+      "sha256": "89dc7d89459f6faff392c9347af4ac834f986132deee22532935d7850328d953",
+      "filename": "diehao-fork-community-windows-x64-setup.exe",
+      "size": 24820764
+    }
+  }
+}
