@@ -1,15 +1,15 @@
 {
-  "version": "0.9.33",
+  "version": "0.9.34",
   "edition": "community",
-  "notes": "修复画布单击预置模块时，偶发的指针偏移被保存为模块位置的问题。初次选取输入框中的文字不再拖动模块。拖动节点或分组时，松开鼠标才保存新位置，取消拖动或窗口失焦时恢复原位。\r\n\r\n改进 Windows 上浏览器文件被占用时的提示。导入停止时保留账号登录状态，切换账号后忽略上一账号迟到的提示。Gemini 账号未登录时显示“待授权登录”，同时调整提示文字排版，并提供官方网页入口。",
-  "pub_date": "2026-12-30T11:07:48Z",
-  "release_page_url": "https://github.com/hoishce/diehao-fork-releases/releases/tag/v0.9.33",
+  "notes": "修复 Windows 客户端打开或重绘视频工作流画布时，原本分开的模块叠在左上角、首次拖动突然跳远的问题。修复适用于默认示例和已保存的画布。\r\n\r\n恢复分组框的尺寸、模块标题和连接端口的颜色，以及左侧模块库和右键菜单中的色点。原有画布数据可继续使用，无需清空或重新导入。",
+  "pub_date": "2026-12-30T12:53:36Z",
+  "release_page_url": "https://github.com/hoishce/diehao-fork-releases/releases/tag/v0.9.34",
   "platforms": {
     "windows": {
-      "url": "https://github.com/hoishce/diehao-fork-releases/releases/download/v0.9.33/diehao-fork-community-windows-x64-setup.exe",
-      "sha256": "4242e6f33ff4bcc3d7afb803f55c785d676c12a8bed5f19c7b216d228fdf6bbb",
+      "url": "https://github.com/hoishce/diehao-fork-releases/releases/download/v0.9.34/diehao-fork-community-windows-x64-setup.exe",
+      "sha256": "3f32a16fbff69dfa12edded1415efdeed51ac6c7eee1e6f883bc11577b6e471e",
       "filename": "diehao-fork-community-windows-x64-setup.exe",
-      "size": 24671535
+      "size": 24676262
     }
   }
 }
