@@ -1,15 +1,15 @@
 {
-  "version": "0.9.32",
+  "version": "0.9.33",
   "edition": "community",
-  "notes": "修复切换账号或群聊失败后原会话消失、较早的后台响应覆盖当前选择、群聊刷新重复绑定滚动事件等问题。私聊和群聊发送失败时会保留草稿，如果已经开始写下一条，可以用“切换草稿”分别找回。增加本地历史消息校验，改进配置写入中断后的保护，并修正群聊任务摘要中的无效分工。\r\n\r\n同一账号下的私聊草稿和附件按话题分别暂存。自托管同步增加版本冲突检查，拉取或合并失败时停止覆盖远端，切换同步目标时重置进度。修复服务端写入出错时仍可能显示成功的问题，并加强附件完整性检查。\r\n\r\n改进小窗口输入、设置键盘操作和英文显示。启动时不再等待部分通知与托盘回调。关闭自动检查更新的选择在本地写入失败时仍对本次运行有效。启动报错页会隐藏常见的个人路径、邮箱和链接信息。\r\n\r\n修复慢速画布导入覆盖后续编辑、旧编号导致连线丢失的问题。检测到其他窗口修改画布时暂停自动保存。减少打开附件时的重复读取，限制大幅面 PDF 的预览尺寸，关闭预览后停止渲染剩余页面。\r\n\r\n自托管快照只从本次包含的会话中收集附件，无法读取、超限或上传失败时分别显示数量。补齐桌面端导出浏览器扩展时缺失的繁体中文名称和说明。",
-  "pub_date": "2026-12-30T03:54:44Z",
-  "release_page_url": "https://github.com/hoishce/diehao-fork-releases/releases/tag/v0.9.32",
+  "notes": "修复画布单击预置模块时，偶发的指针偏移被保存为模块位置的问题。初次选取输入框中的文字不再拖动模块。拖动节点或分组时，松开鼠标才保存新位置，取消拖动或窗口失焦时恢复原位。\r\n\r\n改进 Windows 上浏览器文件被占用时的提示。导入停止时保留账号登录状态，切换账号后忽略上一账号迟到的提示。Gemini 账号未登录时显示“待授权登录”，同时调整提示文字排版，并提供官方网页入口。",
+  "pub_date": "2026-12-30T11:07:48Z",
+  "release_page_url": "https://github.com/hoishce/diehao-fork-releases/releases/tag/v0.9.33",
   "platforms": {
     "windows": {
-      "url": "https://github.com/hoishce/diehao-fork-releases/releases/download/v0.9.32/diehao-fork-community-windows-x64-setup.exe",
-      "sha256": "49b9dfee3d3d035008db8bb71d9aa78524989bf9c70b471cbe57f8441045d5d9",
+      "url": "https://github.com/hoishce/diehao-fork-releases/releases/download/v0.9.33/diehao-fork-community-windows-x64-setup.exe",
+      "sha256": "4242e6f33ff4bcc3d7afb803f55c785d676c12a8bed5f19c7b216d228fdf6bbb",
       "filename": "diehao-fork-community-windows-x64-setup.exe",
-      "size": 24666880
+      "size": 24671535
     }
   }
 }
