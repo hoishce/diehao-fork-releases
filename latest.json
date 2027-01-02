@@ -1,15 +1,15 @@
 {
-  "version": "0.9.34",
+  "version": "0.9.36",
   "edition": "community",
-  "notes": "修复 Windows 客户端打开或重绘视频工作流画布时，原本分开的模块叠在左上角、首次拖动突然跳远的问题。修复适用于默认示例和已保存的画布。\r\n\r\n恢复分组框的尺寸、模块标题和连接端口的颜色，以及左侧模块库和右键菜单中的色点。原有画布数据可继续使用，无需清空或重新导入。",
-  "pub_date": "2026-12-30T12:53:36Z",
-  "release_page_url": "https://github.com/hoishce/diehao-fork-releases/releases/tag/v0.9.34",
+  "notes": "普通并行群聊中，单独 @ 一位成员或只选中一人，就能把任务交给这位主成员。主成员另起一行写「@成员名 具体分工」即可继续派发，每位接收人都能看到原始任务、交接内容和自己的分工。修复后续补发的分工被忽略，以及无关聊天记录干扰当前任务的问题。\r\n\r\n修复 Today 网页已进入聊天页面，客户端仍提示待登录或登录失效的问题。改进空白和单行输入框的识别，并区分等待检测与需要登录的状态。",
+  "pub_date": "2027-01-02T08:29:31Z",
+  "release_page_url": "https://github.com/hoishce/diehao-fork-releases/releases/tag/v0.9.36",
   "platforms": {
     "windows": {
-      "url": "https://github.com/hoishce/diehao-fork-releases/releases/download/v0.9.34/diehao-fork-community-windows-x64-setup.exe",
-      "sha256": "3f32a16fbff69dfa12edded1415efdeed51ac6c7eee1e6f883bc11577b6e471e",
+      "url": "https://github.com/hoishce/diehao-fork-releases/releases/download/v0.9.36/diehao-fork-community-windows-x64-setup.exe",
+      "sha256": "b8ce8e51523b268c1df12d5cd99ff7d4198313c8c81e702c86419e59054c52f0",
       "filename": "diehao-fork-community-windows-x64-setup.exe",
-      "size": 24676262
+      "size": 24612043
     }
   }
 }
